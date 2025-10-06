@@ -1,0 +1,290 @@
+/* Reset some defaults */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+  background: #a8bf92;
+  padding: 15px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  min-height: 100vh;
+  padding: 100px 20px 50px;
+  text-align: center;
+}
+
+/* About Section Styling */
+#about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; /* ensures it looks good on mobile */
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background-color: #f9fafb; /* light background */
+  color: #333;
+  text-align: left;
+}
+
+#about img {
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  position: left;
+}
+
+#about img:hover {
+  transform: scale(1.05);
+}
+
+#about h1 {
+  font-size: 2rem;
+  color: #204e4a; /* sage/green tone if that matches your palette */
+  margin-bottom: 1rem;
+}
+
+#about p {
+  max-width: 600px;
+  line-height: 1.6;
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+
+/* Every odd section → white */
+section:nth-of-type(odd) {
+  background-color: #FFFFFF; /* white */
+}
+
+/* Every even section → sage */
+section:nth-of-type(even) {
+  background-color: #a8bf92; /* sage green */
+  color: white; /* optional: make text readable on sage */
+}
+
+/* Card Container */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Card Styles */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-content h2 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Contact Section */
+#contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0;
+  background-color: #f4f4f4; /* light background so card pops */
+}
+
+/* Contact Card */
+.contact-card {
+  background-color: #9caf88; /* sage green */
+  color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  padding: 30px;
+  width: 350px;
+}
+
+/* Heading inside card */
+.contact-card h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* Form labels */
+.contact-card label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+/* Inputs and textarea */
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Textarea specific */
+.contact-card textarea {
+  resize: none;
+  height: 100px;
+}
+
+/* Submit button */
+.contact-card button {
+  background-color: #6b7c5c; /* darker sage */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+/* Button hover effect */
+.contact-card button:hover {
+  background-color: #a8bf92;
+ /* even darker sage */
+}
+
+/* Direct email link style */
+.contact-card a {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  #contact {
+    padding: 30px 10px;
+  }
+
+  .contact-card {
+    width: 90%; /* make it almost full-width on mobile */
+  }
+}
+
+/* Sidebar container */
+.social-sidebar {
+  position: fixed;
+  top: 50%;
+  left: 20px; /* distance from left edge */
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px; /* space between icons */
+  z-index: 1000; /* stays above other content */
+}
+
+/* Icon styles */
+.social-sidebar img {
+  width: 32px;
+  height: 28px;
+  filter: invert(90%) sepia(5%) saturate(200%) hue-rotate(60deg) brightness(90%) contrast(90%);
+  /* tint effect to match sage/white palette */
+  transition: transform 0.3s, filter 0.3s;
+}
+
+/* Hover effect */
+.social-sidebar img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* Optional background for soft sage feel */
+.social-sidebar a {
+  background-color: #9caf88; /* sage green */
+  padding: 8px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: background 0.3s;
+}
+
+.social-sidebar a:hover {
+  background-color: #6b7c5c; /* darker sage */
+}
+
+/* Fade-in Sections */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scroll-to-top Button */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #9caf88; /* sage green */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-size: 20px;
+  z-index: 1000;
+}
+#scrollTopBtn:hover {
+  background-color: #7f916a; /* darker sage */
+}

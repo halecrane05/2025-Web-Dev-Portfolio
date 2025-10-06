@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haleigh Crane / Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+<!-- Sidebar -->
+<div class="social-sidebar">
+  <a href="https://github.com/halecrane05" target="_blank" aria-label="GitHub">
+    <img src="images/icons8-github-30.png" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/haleigh-crane-758489256/" target="_blank" aria-label="LinkedIn">
+    <img src="images/icons8-linkedin-50.png" alt="LinkedIn">
+  </a>
+  <a href="mailto:haleighcrane05@gmail.com" aria-label="Email">
+    <img src="images/icons8-email-48.png" alt="Email">
+  </a>
+</div>
+
+  <!-- Sections -->
+  <section id="home" class="fade-in">
+    <img src="/images/WebDev-Personal-Logo.png" alt="My WebDev-Personal-Logo" width="300" height="300">
+    <h1 id="typing"></h1>
+    <p>This is where I can showcase my work and share my journey as a developer. My journey started back in highschool! But there is a lot more to me than just coding! I'm huge on family and my other hobbies too! And I love taking my chances and being outdoors when I can too!</p>
+    <p>Go ahead and look at my work! Reach out to me and lets work together!</p>
+  </section>
+
+  <section id="about" class="fade-in">
+    <img src="/images/Avatar.png.jpg" alt="My Avatar Photo" width="200" height="300">
+    <h1>About Me</h1>
+    <p>Hi, I’m Haleigh 👋 — a passionate web developer who loves creating clean, modern, and user-friendly websites. I enjoy turning ideas into code and helping people bring their digital visions to life.
+    My Web Development journey, Ironically started in highschool. I took a Web Development class not knowing it was about coding. I knew nothing about coding and even emailed my teacher terrified about the class and my chances at passing. Lets just say, by the end of the course I was passing and had absolutley fallen in love with coding and Web Development.</p>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <p>My Projects</p>
+    <div class="card-container">
+      <div class="card">
+        <img src="images/Earth Website.png" alt="Project 1">
+        <div class="card-content">
+          <h2>Project One</h2>
+          <p>A clean multi-page website designed around Earth.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/Cranes Meats.png" alt="Project 2">
+        <div class="card-content">
+          <h2>Project Two</h2>
+          <p>A multi-page website targeting to food industry. And a project inspried by my father.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/Newspaper Design.png" alt="Project 3">
+        <div class="card-content">
+          <h2>Project Three</h2>
+          <p>A clean, creatively laid out Newspaper page.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <div class="contact-card">
+    <h1>Contact Me</h1>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="your@email.com">
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone" placeholder="(123) 456-7890">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+    <p style="text-align:center; margin-top:15px;">
+      Or email me directly: <a href="mailto:haleighcrane05@gmail.com" style="color:white; text-decoration:underline;">haleighcrane05@gmail.com</a>
+    </p>
+  </div>
+</section>
+
+<style>
+  #contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+    background-color: #f4f4f4; /* light background to make card pop */
+  }
+
+  .contact-card {
+    background-color: #9caf88; /* sage green */
+    color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    padding: 30px;
+    width: 350px;
+  }
+
+  .contact-card h2 {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .contact-card label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+  }
+
+  .contact-card input,
+  .contact-card textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 14px;
+  }
+
+  .contact-card textarea {
+    resize: none;
+    height: 100px;
+  }
+
+  .contact-card button {
+    background-color: #6b7c5c; /* darker sage */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+
+  .contact-card button:hover {
+    background-color: #55644a; /* even darker sage */
+  }
+
+  .contact-card a {
+    color: white;
+    text-decoration: underline;
+  }
+</style>
+    <p>Let’s collaborate! Reach me at <a href="mailto:haleighcrane05@gmail.com">haleighcrane05@gmail.com</a></p>
+  </section>
+
+  <button id="scrollTopBtn">↑</button>
+
+  <script>
+// 1. Smooth scrolling for navbar links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href")).scrollIntoView({
+      behavior: "smooth"
+    });
+  });
+});
+
+// 2. Fade-in sections on scroll
+const fadeElems = document.querySelectorAll('.fade-in');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+});
+fadeElems.forEach(elem => observer.observe(elem));
+
+// 3. Typing effect for hero
+const text = "Welcome to My Portfolio!";
+let index = 0;
+function typeEffect() {
+  if (index < text.length) {
+    document.getElementById("typing").textContent += text.charAt(index);
+    index++;
+    setTimeout(typeEffect, 100);
+  }
+}
+typeEffect();
+
+// 4. Scroll-to-top button
+const scrollBtn = document.getElementById("scrollTopBtn");
+window.onscroll = function() {
+  scrollBtn.style.display = (window.scrollY > 300) ? "block" : "none";
+};
+scrollBtn.onclick = function() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+};
+</script>
+
+<style>
+
+/* Fade-in Sections */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scroll-to-top Button */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #9caf88; /* sage green */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-size: 20px;
+  z-index: 1000;
+}
+#scrollTopBtn:hover {
+  background-color: #7f916a; /* darker sage */
+}
+
+</body>
+</html>
